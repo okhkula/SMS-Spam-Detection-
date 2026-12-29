@@ -1,10 +1,12 @@
-# SMS Spam Detection
+# 📱 SMS Spam Detection
+
+![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
 
 A neural network that classifies SMS messages as **spam** or **ham** (legitimate), built with TensorFlow/Keras. This was a group project for the Programming for Data Analytics 2 (PDA2) course.
 
 The final model reaches **97.78% accuracy** and a **91.12% spam F1-score** on a held-out test set.
 
-## Results
+## 📊 Results
 
 Test set of 1,034 messages, using a 0.5 decision threshold:
 
@@ -25,7 +27,7 @@ Test set of 1,034 messages, using a 0.5 decision threshold:
 
 The main weakness is missed spam: 13 of the 131 spam messages were classified as ham.
 
-## Dataset
+## 🗃️ Dataset
 
 The project uses the [SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) from the UCI Machine Learning Repository.
 
@@ -36,7 +38,7 @@ The project uses the [SMS Spam Collection](https://archive.ics.uci.edu/dataset/2
 
 The dataset is not included in this repository.
 
-## How it works
+## 🔍 How it works
 
 1. **Cleaning:** remove duplicates, lowercase the text, replace URLs and email addresses with tokens, and strip special characters.
 2. **Splitting:** stratified split into 3,308 training, 827 validation and 1,034 test messages.
@@ -45,7 +47,7 @@ The dataset is not included in this repository.
 5. **Tuning:** compare 12 configurations, changing one hyperparameter at a time. A learning rate of 0.005 gave the best validation F1-score (0.8955), though all 12 were close (0.8768 to 0.8955).
 6. **Evaluation:** score the selected model on the test set, which was not used for model selection.
 
-## How to run
+## ▶️ How to run
 
 The notebook is written for Google Colab.
 
@@ -64,11 +66,11 @@ predict_sms("Congratulations! You have won a free prize. Call now to claim it.")
 # Spam Probability: 99.99%
 ```
 
-## Built with
+## 🛠️ Built with
 
 Python, TensorFlow/Keras, scikit-learn, pandas, NumPy and Matplotlib
 
-## Team
+## 👥 Team
 
 | Member | Part |
 |---|---|
@@ -78,7 +80,7 @@ Python, TensorFlow/Keras, scikit-learn, pandas, NumPy and Matplotlib
 | Hanan | Neural network development and training |
 | Bibi | Model evaluation and experiments |
 
-## License
+## 📄 License
 
 The code is released under the [MIT License](LICENSE). The dataset is licensed separately under CC BY 4.0:
 
