@@ -25,6 +25,8 @@ Test set of 1,034 messages, using a 0.5 decision threshold:
 | **Actual ham** | 893 | 10 |
 | **Actual spam** | 13 | 118 |
 
+![Confusion matrix on the test set](images/confusion-matrix.png)
+
 The main weakness is missed spam: 13 of the 131 spam messages were classified as ham.
 
 ## 🗃️ Dataset
@@ -52,7 +54,7 @@ The dataset is not included in this repository.
 The notebook is written for Google Colab.
 
 1. Download the [dataset](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) and unzip it.
-2. [Open the notebook in Colab](https://colab.research.google.com/github/okhkula/SMS-Spam-Detection-/blob/main/PDA2_project_Final.ipynb).
+2. [Open the notebook in Colab](https://colab.research.google.com/github/okhkula/SMS-Spam-Detection-/blob/main/sms_spam_detection.ipynb).
 3. Open **Files** in the left sidebar and upload `SMSSpamCollection` (it should land in `/content`).
 4. Select **Runtime → Run all**.
 
